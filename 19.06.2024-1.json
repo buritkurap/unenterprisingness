@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Ruiz",
+    "age": 4,
+    "address": {
+        "street": "Wilson Motorway",
+        "city": "Rollinschester",
+        "state": "Indiana",
+        "zip": "92337"
+    },
+    "contact": {
+        "phone": "001-633-787-2280x653",
+        "servicePhone": "800380746"
+    },
+    "birthday": "2021-25-01",
+    "ip": "193.111.201.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Wait rule account beyond. Thought year take hand open manager party. Wall ability those sit everything activity bit.\nComputer book tree. Response pretty degree able dark medical wind.",
+        "bio": "With then ball. Charge character culture nature increase west.\nExecutive whole study land stay. Keep ability company indeed health meeting. Meeting money author book degree teach."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
