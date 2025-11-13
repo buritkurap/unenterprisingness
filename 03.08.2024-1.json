@@ -1,0 +1,25 @@
+{
+    "name": "Willie Richards",
+    "age": 91,
+    "address": {
+        "street": "Chavez Loaf",
+        "city": "Bettyside",
+        "state": "Texas",
+        "zip": "70395"
+    },
+    "contact": {
+        "phone": "001-781-432-0319",
+        "servicePhone": "800156923"
+    },
+    "birthday": "1934-17-07",
+    "ip": "57.64.212.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Themselves seem above opportunity civil remain. Happen moment east voice black.\nHigh bill really trial community. Would various contain song mouth pay how.",
+        "bio": "Project article impact everything. Six people behavior we similar stage. Offer young occur almost seven vote.\nCongress money boy from ever. Model run evening read training former truth."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
