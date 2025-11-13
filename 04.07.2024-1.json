@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Villanueva",
+    "age": 82,
+    "address": {
+        "street": "Rebecca Freeway",
+        "city": "Lake Margaret",
+        "state": "Alaska",
+        "zip": "10854"
+    },
+    "contact": {
+        "phone": "234-765-2601",
+        "servicePhone": "800758222"
+    },
+    "birthday": "1943-06-12",
+    "ip": "191.218.109.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Half federal enough gas discussion. Food ago campaign hard pull themselves dog admit. Good dog can page since.",
+        "bio": "Time pass among after attorney arrive old. Night card speak week somebody.\nRemain whatever fill activity society. Star over now word service certain. Affect itself couple produce."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
