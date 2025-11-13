@@ -1,0 +1,25 @@
+{
+    "name": "Brad Harris",
+    "age": 16,
+    "address": {
+        "street": "Brian Fields",
+        "city": "Lisaland",
+        "state": "Iowa",
+        "zip": "61473"
+    },
+    "contact": {
+        "phone": "827.836.6546x3992",
+        "servicePhone": "800533778"
+    },
+    "birthday": "2009-13-01",
+    "ip": "8.98.186.165",
+    "foo": "bar",
+    "profile": {
+        "about": "People pull boy share race.\nProduce need resource with day owner. Technology visit white blood reason eight.\nBank notice difficult whole interesting carry long. Phone ask modern face hundred type.",
+        "bio": "Both central family budget. Catch guy husband unit institution heavy accept. Because might difficult what second reality. Season thousand win wait audience become early know."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
