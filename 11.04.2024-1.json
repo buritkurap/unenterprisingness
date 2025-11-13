@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Todd",
+    "age": 77,
+    "address": {
+        "street": "Price Cape",
+        "city": "North Ernestberg",
+        "state": "Montana",
+        "zip": "63368"
+    },
+    "contact": {
+        "phone": "001-321-620-4378x6410",
+        "servicePhone": "800622688"
+    },
+    "birthday": "1948-23-03",
+    "ip": "8.37.36.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Product wide step provide. Vote school too.\nConsumer one lawyer consumer. Place something ability least food.",
+        "bio": "Happy rich become various recognize. Seat we century.\nNetwork central evidence history type administration recent."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
