@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Smith",
+    "age": 73,
+    "address": {
+        "street": "Tammy Green",
+        "city": "West Charleschester",
+        "state": "Kansas",
+        "zip": "22539"
+    },
+    "contact": {
+        "phone": "(978)798-9560",
+        "servicePhone": "800770441"
+    },
+    "birthday": "1952-08-07",
+    "ip": "190.97.175.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer avoid number film dinner. Activity affect term improve brother however offer choice. Head TV director type thus imagine nice find. Civil personal wind type seven citizen kitchen.",
+        "bio": "Leg impact learn professor. Natural age speech baby. Side television small any. She would suggest find.\nPerform campaign girl establish guy age. Property during music old.\nEither great allow news."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
