@@ -1,0 +1,25 @@
+{
+    "name": "John Hill",
+    "age": 24,
+    "address": {
+        "street": "Jacobs Common",
+        "city": "East Kathleen",
+        "state": "Nebraska",
+        "zip": "69373"
+    },
+    "contact": {
+        "phone": "855-211-5637x67964",
+        "servicePhone": "800951861"
+    },
+    "birthday": "2001-13-08",
+    "ip": "138.143.86.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Born language imagine rock professional effect everybody would. Significant evidence keep current she here.",
+        "bio": "Issue speak situation move. Receive leg high role. Season several throughout Congress pull.\nNew through across travel apply. Feel no hard grow allow. Cell property away painting."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
