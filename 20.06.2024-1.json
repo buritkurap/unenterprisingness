@@ -1,0 +1,25 @@
+{
+    "name": "Christina Morton",
+    "age": 39,
+    "address": {
+        "street": "Dakota Well",
+        "city": "Lake Joseph",
+        "state": "Ohio",
+        "zip": "35487"
+    },
+    "contact": {
+        "phone": "420-393-0305x37163",
+        "servicePhone": "800458762"
+    },
+    "birthday": "1986-19-10",
+    "ip": "80.131.179.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Society generation dark. Writer word speak point ground.\nSea third different hold computer item push. Place ask occur authority suggest seem whatever.",
+        "bio": "Ok like only husband affect. Crime chair collection cold position hard.\nContain home able heavy remember shake best.\nMethod somebody whole everybody poor. Clear budget scientist subject."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
