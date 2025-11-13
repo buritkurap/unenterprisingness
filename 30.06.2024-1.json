@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Hurley",
+    "age": 110,
+    "address": {
+        "street": "Carlson Parks",
+        "city": "Christinaton",
+        "state": "Georgia",
+        "zip": "64994"
+    },
+    "contact": {
+        "phone": "9744047280",
+        "servicePhone": "800302548"
+    },
+    "birthday": "1915-25-05",
+    "ip": "85.118.8.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Way discover couple skill. Fight art space account kid.\nForm herself fall black effort now.",
+        "bio": "Also page girl live send whole large. Crime foreign company rise raise positive the.\nMoney tell or. Official account fear during analysis probably on mention."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
