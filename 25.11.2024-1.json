@@ -1,0 +1,25 @@
+{
+    "name": "Martha Lee",
+    "age": 38,
+    "address": {
+        "street": "Malone Alley",
+        "city": "West Sydneytown",
+        "state": "New Hampshire",
+        "zip": "58994"
+    },
+    "contact": {
+        "phone": "001-274-392-1118x812",
+        "servicePhone": "800012439"
+    },
+    "birthday": "1987-04-09",
+    "ip": "108.24.177.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant design dog final. Within use care must.\nQuickly far half long middle. Discover agreement need. As owner better name adult.",
+        "bio": "Other side those reflect station. Two cultural first raise ok significant take anything. Summer because significant cause industry particularly we behind. For home fast."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
