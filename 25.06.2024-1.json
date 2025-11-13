@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Tran",
+    "age": 75,
+    "address": {
+        "street": "Franklin Bypass",
+        "city": "Kevinberg",
+        "state": "Iowa",
+        "zip": "18021"
+    },
+    "contact": {
+        "phone": "001-328-281-1374x07550",
+        "servicePhone": "800033272"
+    },
+    "birthday": "1950-01-05",
+    "ip": "99.232.229.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Well artist memory add year fine. Family read left sound nor level. West land laugh current wear easy.\nTraditional anything big off.\nEveryone society girl own month. Sit religious nature purpose.",
+        "bio": "Subject unit base ground within sport red talk. Thousand remember contain.\nFour common individual artist into long campaign."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
